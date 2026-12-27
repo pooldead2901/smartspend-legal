@@ -12,7 +12,7 @@ h1 { font-size: 30px; margin: 0 0 4px; }
 h2 { font-size: 19px; margin: 32px 0 8px; }
 .muted { color: var(--muted); margin-top: 0; }
 a { color: var(--primary); }
-ul { padding-left: 22px; }
+ul, ol { padding-left: 22px; }
 li { margin: 6px 0; }
 .callout { background: var(--soft); border-radius: 12px; padding: 14px 16px; margin: 20px 0; }
 .links a { display: block; padding: 14px 16px; margin: 10px 0; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; font-weight: 600; }
